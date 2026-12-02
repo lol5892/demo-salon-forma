@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тихий тон — салон красоты | Демосайт</title>
+<meta name="description" content="Демонстрационный сайт салона красоты: стрижки, окрашивание, уход и интерактивный выбор услуги, мастера и времени.">
+<meta name="theme-color" content="#f5eee7"><meta property="og:type" content="website"><meta property="og:title" content="Тихий тон — салон красоты">
+<meta property="og:description" content="Демонстрационный сайт с меню процедур и интерактивной записью.">
+<link rel="stylesheet" href="style.css"><script defer src="salon.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<div class="demo">Демонстрационный сайт · салон и специалисты вымышлены</div>
+<header class="wrap header">
+<a class="wordmark" href="#main">тихий<span>.</span>тон</a>
+<nav aria-label="Основное меню"><a href="#services">Процедуры</a><a href="#team">Мастера</a><a href="#portfolio">Галерея</a><a href="#contact">Контакты</a></nav>
+<a class="pill" href="#booking">Выбрать время <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+<section class="hero wrap" id="home">
+<div class="hero-copy"><p class="eyebrow"><span aria-hidden="true">✦</span> Ателье волос</p>
+<h1>Тихая роскошь.<br><em>Живые волосы.</em></h1>
+<p>Стрижки, цвет и уход, которые легко носить каждый день. Подбираем форму и оттенок с учётом того, как вы укладываете волосы дома.</p>
+<a class="button" href="#booking">Подобрать процедуру <span aria-hidden="true">↗</span></a></div>
+<figure class="hero-image"><img src="assets/interior.webp" width="960" height="640" fetchpriority="high" alt="Интерьер салона с креслами и зеркалами в тёплых бежевых тонах"><figcaption>Тихий тон / пространство салона</figcaption></figure>
+</section>
+<section class="wrap section" id="services"><div class="section-head"><div><p class="eyebrow">Меню процедур</p><h2>Форма, цвет, уход</h2></div><p>Стоимость и продолжительность показаны для демонстрации подбора. Выберите процедуру, чтобы перейти к записи.</p></div>
+<div class="filters" role="group" aria-label="Категории услуг"><button aria-pressed="true" data-filter="all">Все</button><button aria-pressed="false" data-filter="cut">Стрижки</button><button aria-pressed="false" data-filter="color">Окрашивание</button><button aria-pressed="false" data-filter="care">Уход</button></div>
+<div id="service-list" class="menu-list">
+<article data-category="cut"><div><h3>Стрижка и укладка</h3><p>Подбор формы, мытьё, стрижка и укладка.</p></div><div><span>70 мин</span><strong>4 500 ₽</strong></div><button data-service="cut-shape" aria-label="Выбрать стрижку и укладку">↗</button></article>
+<article data-category="cut"><div><h3>Укладка</h3><p>Брашинг или мягкие волны.</p></div><div><span>45 мин</span><strong>2 800 ₽</strong></div><button data-service="cut-style" aria-label="Выбрать укладку">↗</button></article>
+<article data-category="color"><div><h3>Тонирование</h3><p>Обновление оттенка и блеска по длине.</p></div><div><span>90 мин</span><strong>6 900 ₽</strong></div><button data-service="color-tone" aria-label="Выбрать тонирование">↗</button></article>
+<article data-category="color"><div><h3>Балаяж</h3><p>Мягкие переходы цвета с растяжкой от корней.</p></div><div><span>180 мин</span><strong>12 500 ₽</strong></div><button data-service="color-balayage" aria-label="Выбрать балаяж">↗</button></article>
+<article data-category="care"><div><h3>Глубокое увлажнение</h3><p>Уход для сухих волос с укладкой.</p></div><div><span>60 мин</span><strong>5 200 ₽</strong></div><button data-service="care-hydrate" aria-label="Выбрать глубокое увлажнение">↗</button></article>
+</div></section>
+<section id="team" class="team-band"><div class="wrap section"><div class="section-head"><div><p class="eyebrow">Команда</p><h2>Ваши мастера</h2></div><p>Можно выбрать специалиста по направлению или посмотреть все доступные варианты в форме.</p></div>
+<div class="team-grid">
+<article><img src="assets/mira.webp" width="960" height="640" loading="lazy" alt="Иллюстративный портрет Миры"><div><h3>Мира</h3><p>Стрижки и укладки</p><button class="text-button" data-master="mira">Время у Миры ↗</button></div></article>
+<article><img src="assets/vera.webp" width="960" height="640" loading="lazy" alt="Иллюстративный портрет Веры"><div><h3>Вера</h3><p>Колористика и уход</p><button class="text-button" data-master="vera">Время у Веры ↗</button></div></article>
+</div></div></section>
+<section class="wrap section" id="portfolio"><div class="section-head"><div><p class="eyebrow">Галерея</p><h2>Цвет и пространство</h2></div><p>Иллюстрации для демонстрационного проекта.</p></div>
+<div class="gallery">
+<button data-photo="color.webp" data-caption="Мягкий переход цвета по длине"><img src="assets/color.webp" alt="Каштановые волосы с мягким переходом оттенка" width="960" height="640" loading="lazy"><span>Мягкий переход цвета <span aria-hidden="true">↗</span></span></button>
+<button data-photo="interior.webp" data-caption="Пространство салона"><img src="assets/interior.webp" alt="Пространство салона" width="960" height="640" loading="lazy"><span>Интерьер <span aria-hidden="true">↗</span></span></button>
+</div></section>
+<section class="book-band" id="booking"><div class="wrap book-layout"><div><p class="eyebrow">Демонстрационная запись</p><h2>Планируйте визит</h2><p>Выберите процедуру, мастера и время. В конце увидите пример подтверждения. Форма работает в браузере и не запрашивает контактные данные.</p><div id="summary" class="summary" aria-live="polite"></div></div>
+<form id="booking-form"><label>Процедура<select name="service" id="service" required></select></label><label>Мастер<select name="master" id="master" required></select></label>
+<div class="book-pair"><label>День<select name="day" id="day" required><option value="">Выберите день</option><option>Пятница</option><option>Суббота</option><option>Воскресенье</option></select></label><label>Время<select name="time" id="time" required><option value="">Сначала выберите день</option></select></label></div>
+<button class="button" type="submit">Показать подтверждение <span aria-hidden="true">↗</span></button><p class="form-result" id="booking-result" role="status" hidden></p></form></div></section>
+</main>
+<footer class="wrap footer" id="contact"><div><a class="wordmark" href="#main">тихий<span>.</span>тон</a><p>Вымышленный салон красоты · Москва</p></div><div><strong>Режим работы в демо</strong><p>Вт–вс, 10:00–20:00</p></div><div><a href="#booking">Перейти к демонстрационной записи ↗</a></div></footer>
+<dialog id="gallery-dialog" aria-labelledby="gallery-caption"><button type="button" id="gallery-close" aria-label="Закрыть фото">×</button><img id="gallery-photo" alt=""><p id="gallery-caption"></p></dialog>
+</body></html>
